@@ -6,9 +6,9 @@
     "with-env": "dotenv -e .env --",
     "db:push": "pnpm with-env drizzle-kit push:mysql",
     "db:studio": "pnpm with-env drizzle-kit studio",
-    "dev": "pnpm with-env next dev --turbo",
-    "build": "pnpm with-env cross-env NODE_ENV=production next build",
-    "start": "pnpm with-env cross-env NODE_ENV=production next start",
+    "dev": "node init && pnpm with-env next dev --turbo",
+    "build": "node init && pnpm with-env cross-env NODE_ENV=production next build",
+    "start": "node init && pnpm with-env cross-env NODE_ENV=production next start",
     "lint": "next lint"
   },
   "engines": {
@@ -44,7 +44,6 @@
     "@visx/responsive": "^3.10.2",
     "@visx/scale": "^3.5.0",
     "class-variance-authority": "^0.7.0",
-    "clipboard-polyfill": "^4.1.0",
     "clsx": "^2.0.0",
     "d3": "^7.9.0",
     "dataloader": "^2.2.2",
